@@ -25,44 +25,44 @@ const useCounter = (end: number, duration: number = 2500, start: boolean = false
   return count;
 };
 
-// --- Stat Card Component (Professional Light Theme) ---
+// --- Stat Card Component ---
 const StatCard = ({ item, isVisible, index }: { item: any; isVisible: boolean; index: number }) => {
   const count = useCounter(parseInt(item.value), 2500, isVisible);
 
   return (
     <div
-      className={`relative group bg-white border border-slate-100 rounded-[2.5rem] p-10 overflow-hidden shadow-xl shadow-slate-100/50 hover:shadow-2xl hover:shadow-slate-200 hover:-translate-y-3 transition-all duration-700 ${
+      className={`relative group bg-white border border-slate-100 p-6 md:p-10 overflow-hidden shadow-lg shadow-slate-200/50 rounded-2xl md:rounded-[2.5rem] transition-all duration-700 ${
         isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-12"
       }`}
       style={{ transitionDelay: `${index * 150}ms` }}
     >
-      {/* Background Watermark Icon (Very Faint) */}
-      <div className={`absolute -right-6 -bottom-6 opacity-[0.03] group-hover:opacity-[0.07] transition-all duration-700 transform group-hover:scale-125 -rotate-12 ${item.textColor}`}>
-        <item.icon className="w-48 h-48" />
+      {/* Background Watermark Icon */}
+      <div className={`absolute -right-4 -bottom-4 opacity-[0.03] group-hover:opacity-[0.07] transition-all duration-700 transform group-hover:scale-125 -rotate-12 ${item.textColor}`}>
+        <item.icon className="w-24 h-24 md:w-48 md:h-48" />
       </div>
 
-      {/* Top Icon with Colored Glow */}
-      <div className={`inline-flex p-4 rounded-2xl mb-8 bg-white shadow-lg ${item.shadowColor} border border-slate-50 group-hover:scale-110 group-hover:-rotate-3 transition-all duration-500`}>
-        <item.icon className={`w-8 h-8 ${item.textColor}`} />
+      {/* Top Icon Circle */}
+      <div className={`inline-flex p-3 md:p-4 rounded-xl md:rounded-2xl mb-4 md:mb-8 bg-white shadow-md ${item.shadowColor} border border-slate-50 group-hover:scale-110 group-hover:-rotate-3 transition-all duration-500`}>
+        <item.icon className={`w-6 h-6 md:w-8 md:h-8 ${item.textColor}`} />
       </div>
 
       {/* Content */}
       <div className="relative z-10">
-        <div className="flex items-baseline gap-1 mb-3">
-          <span className="text-6xl font-black text-slate-900 tracking-tighter">
+        <div className="flex items-baseline gap-0.5 md:gap-1 mb-1 md:mb-3">
+          <span className="text-3xl md:text-6xl font-black text-slate-900 tracking-tighter leading-none">
             {count}
           </span>
-          <span className={`text-4xl font-black ${item.textColor}`}>
+          <span className={`text-xl md:text-4xl font-black ${item.textColor}`}>
             {item.suffix}
           </span>
         </div>
-        <h3 className="text-slate-400 font-black uppercase tracking-[0.2em] text-[10px]">
+        <h3 className="text-slate-400 font-black uppercase tracking-[0.1em] md:tracking-[0.2em] text-[8px] md:text-[10px] leading-tight">
           {item.label}
         </h3>
       </div>
 
-      {/* Interactive Bottom Progress Bar */}
-      <div className={`absolute bottom-0 left-0 w-full h-1.5 ${item.accentBg} transform scale-x-0 group-hover:scale-x-100 transition-transform duration-700 origin-left`} />
+      {/* Progress Bar Accent */}
+      <div className={`absolute bottom-0 left-0 w-full h-1 md:h-1.5 ${item.accentBg} transform scale-x-0 group-hover:scale-x-100 transition-transform duration-700 origin-left`} />
     </div>
   );
 };
@@ -81,16 +81,14 @@ export function StatsSection() {
       },
       { threshold: 0.1 }
     );
-
     if (sectionRef.current) observer.observe(sectionRef.current);
-
     return () => observer.disconnect();
   }, []);
 
   const stats = [
     {
       value: "50",
-      label: "Institutional Tools",
+      label: "Modern Sports Tools",
       suffix: "+",
       icon: Trophy,
       textColor: "text-amber-500",
@@ -99,16 +97,16 @@ export function StatsSection() {
     },
     {
       value: "500",
-      label: "Active Students",
+      label: "Elite Athletes",
       suffix: "+",
       icon: Users,
-      textColor: "text-emerald-600",
-      accentBg: "bg-emerald-600",
-      shadowColor: "shadow-emerald-100",
+      textColor: "text-orange-500", // Updated from Green to Orange-Yellow
+      accentBg: "bg-orange-500",
+      shadowColor: "shadow-orange-100",
     },
     {
       value: "15",
-      label: "FIDE Coaches",
+      label: "Expert Mentors",
       suffix: "+",
       icon: GraduationCap,
       textColor: "text-blue-600",
@@ -117,7 +115,7 @@ export function StatsSection() {
     },
     {
       value: "1000",
-      label: "Games Analyzed",
+      label: "Victories Achieved",
       suffix: "+",
       icon: Swords,
       textColor: "text-rose-500",
@@ -129,37 +127,35 @@ export function StatsSection() {
   return (
     <section
       ref={sectionRef}
-      className="py-24 relative bg-white overflow-hidden"
+      className="py-16 md:py-24 relative bg-white overflow-hidden"
     >
-      {/* --- Background Patterns --- */}
+      {/* --- Background Pattern --- */}
       <div className="absolute inset-0 pointer-events-none">
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full bg-[radial-gradient(#e2e8f0_1px,transparent_1px)] [background-size:40px_40px] opacity-40" />
-        <div className="absolute top-1/2 left-0 w-[600px] h-[600px] bg-emerald-50 rounded-full blur-[120px] opacity-50 -translate-y-1/2 -translate-x-1/2" />
-        <div className="absolute bottom-0 right-0 w-[600px] h-[600px] bg-blue-50 rounded-full blur-[120px] opacity-40 translate-y-1/2 translate-x-1/2" />
+        <div className="absolute inset-0 opacity-[0.03]" 
+             style={{ backgroundImage: 'radial-gradient(#d97706 1px, transparent 1px)', backgroundSize: '40px 40px' }} />
       </div>
       
-      <div className="container mx-auto px-6 relative z-10">
+      <div className="container mx-auto px-4 relative z-10">
         
         {/* Header Section */}
-        <div className={`text-center max-w-3xl mx-auto mb-20 transition-all duration-1000 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}>
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-50 border border-emerald-100 text-emerald-700 text-[10px] font-black uppercase tracking-[0.2em] mb-6">
+        <div className={`text-center max-w-3xl mx-auto mb-12 md:mb-20 transition-all duration-1000 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}>
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-amber-50 border border-amber-100 text-amber-700 text-[10px] font-black uppercase tracking-[0.2em] mb-6 shadow-sm">
             <ChartBar className="w-3.5 h-3.5" />
-            <span>Championship Metrics</span>
+            <span>Academy Metrics</span>
           </div>
           
-          <h2 className="text-5xl md:text-5xl font-black text-slate-900 mb-6 tracking-tight leading-none">
-            Our Impact in{" "}
-            <span className="text-emerald-600">Numbers</span>
+          <h2 className="text-3xl md:text-5xl font-black text-slate-900 mb-4 md:mb-6 tracking-tight leading-tight">
+            Our Excellence in <span className="text-amber-500 italic">Numbers</span>
           </h2>
           
-          <p className="text-lg text-slate-500 font-medium max-w-2xl mx-auto leading-relaxed">
-            We measure our success by the strategic growth of our students. Here is the 
-            influence Telangana Chess Academy has built in the chess world.
+          <p className="text-sm md:text-lg text-slate-500 font-medium max-w-2xl mx-auto leading-relaxed px-4">
+            Transforming athletic potential into measurable success. Here is the 
+            impact Telangana Sports Academy is making.
           </p>
         </div>
 
-        {/* Stats Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-10">
+        {/* Stats Grid: 2-in-one-line on mobile */}
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-10">
           {stats.map((stat, index) => (
             <StatCard 
               key={index} 

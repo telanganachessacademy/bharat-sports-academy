@@ -46,12 +46,12 @@ export function Footer() {
       
       {/* --- Aesthetic Background --- */}
       <div className="absolute inset-0 pointer-events-none">
-         <div className="absolute top-0 left-1/4 w-[400px] h-[400px] bg-emerald-50 rounded-full blur-[100px] opacity-60" />
-         <div className="absolute bottom-0 right-0 w-[400px] h-[400px] bg-blue-50 rounded-full blur-[100px] opacity-60" />
+         <div className="absolute top-0 left-1/4 w-[400px] h-[400px] bg-amber-50 rounded-full blur-[100px] opacity-60" />
+         <div className="absolute bottom-0 right-0 w-[400px] h-[400px] bg-slate-50 rounded-full blur-[100px] opacity-60" />
       </div>
 
-      {/* Institutional Top Accent */}
-      <div className="h-1.5 w-full bg-emerald-600"></div>
+      {/* Institutional Top Accent - Changed to Amber */}
+      <div className="h-1.5 w-full bg-amber-600"></div>
 
       <div className="container mx-auto max-w-7xl px-6 pt-20 pb-10 relative z-10">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-16 lg:gap-12">
@@ -61,16 +61,16 @@ export function Footer() {
             <div className="flex items-center gap-4">
               {/* Refined Logo Box */}
               <div className="w-14 h-14 bg-white border border-slate-100 rounded-2xl flex items-center justify-center shadow-xl shadow-slate-200/50">
-                <span className="text-emerald-600 font-black text-2xl">♔</span>
+                <span className="text-amber-600 font-black text-2xl">♔</span>
               </div>
               <div className="flex flex-col">
                 <h3 className="font-black text-xl text-slate-900 tracking-tighter whitespace-nowrap">
-                  Telangana Chess <span className="text-emerald-600">Academy</span>
+                  Telangana Chess <span className="text-amber-600">Academy</span>
                 </h3>
                 <div className="flex items-center gap-2 mt-1">
-                   <div className="flex items-center gap-1 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-100">
-                      <Award className="w-3 h-3 text-emerald-600" />
-                      <span className="text-[9px] text-emerald-700 font-black uppercase tracking-widest">FIDE Certified</span>
+                   <div className="flex items-center gap-1 bg-amber-50 px-2 py-0.5 rounded border border-amber-100">
+                      <Award className="w-3 h-3 text-amber-600" />
+                      <span className="text-[9px] text-amber-700 font-black uppercase tracking-widest">FIDE Certified</span>
                    </div>
                 </div>
               </div>
@@ -80,7 +80,7 @@ export function Footer() {
               The premier institution for strategic excellence in Telangana. We forge champions by blending traditional wisdom with modern engine analysis.
             </p>
 
-            {/* Social Buttons - Varied Colors */}
+            {/* Social Buttons */}
             <div className="flex gap-3">
               {socialLinks.map((social, index) => (
                 <a
@@ -101,16 +101,16 @@ export function Footer() {
           <div className="lg:col-span-2">
             <h4 className="font-black text-slate-900 text-xs uppercase tracking-[0.2em] mb-8 flex items-center gap-3">
                Explore
-               <span className="h-1 w-8 bg-emerald-600 rounded-full" />
+               <span className="h-1 w-8 bg-amber-600 rounded-full" />
             </h4>
             <ul className="space-y-4">
               {quickLinks.map((link, index) => (
                 <li key={index}>
                   <Link
                     href={link.href}
-                    className="group flex items-center text-sm font-bold text-slate-500 hover:text-emerald-600 transition-all"
+                    className="group flex items-center text-sm font-bold text-slate-500 hover:text-amber-600 transition-all"
                   >
-                    <ChevronRight className="w-4 h-4 mr-2 text-slate-200 group-hover:text-emerald-500 transition-all group-hover:translate-x-1" />
+                    <ChevronRight className="w-4 h-4 mr-2 text-slate-200 group-hover:text-amber-500 transition-all group-hover:translate-x-1" />
                     {link.name}
                   </Link>
                 </li>
@@ -122,12 +122,12 @@ export function Footer() {
           <div className="lg:col-span-3">
             <h4 className="font-black text-slate-900 text-xs uppercase tracking-[0.2em] mb-8 flex items-center gap-3">
                Connect
-               <span className="h-1 w-8 bg-emerald-600 rounded-full" />
+               <span className="h-1 w-8 bg-amber-600 rounded-full" />
             </h4>
             <div className="space-y-4">
-              <a href="tel:+919864646481" className="flex items-center gap-4 group p-4 rounded-2xl bg-slate-50 border border-transparent hover:border-emerald-100 hover:bg-emerald-50/30 transition-all">
+              <a href="tel:+919864646481" className="flex items-center gap-4 group p-4 rounded-2xl bg-slate-50 border border-transparent hover:border-amber-100 hover:bg-amber-50/30 transition-all">
                 <div className="w-10 h-10 bg-white shadow-sm border border-slate-100 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform">
-                  <Phone className="w-4 h-4 text-emerald-600" />
+                  <Phone className="w-4 h-4 text-amber-600" />
                 </div>
                 <div className="flex flex-col min-w-0">
                   <span className="text-[10px] text-slate-400 font-black uppercase tracking-widest">Call</span>
@@ -147,7 +147,7 @@ export function Footer() {
 
               <div className="flex items-center gap-4 p-4">
                 <div className="w-10 h-10 bg-white shadow-sm border border-slate-100 rounded-xl flex items-center justify-center">
-                  <MapPin className="w-4 h-4 text-orange-600" />
+                  <MapPin className="w-4 h-4 text-amber-700" />
                 </div>
                 <div className="flex flex-col">
                   <span className="text-[10px] text-slate-400 font-black uppercase tracking-widest">Visit</span>
@@ -161,7 +161,7 @@ export function Footer() {
           <div className="lg:col-span-3">
             <h4 className="font-black text-slate-900 text-xs uppercase tracking-[0.2em] mb-8 flex items-center gap-3">
                Network
-               <span className="h-1 w-8 bg-emerald-600 rounded-full" />
+               <span className="h-1 w-8 bg-amber-600 rounded-full" />
             </h4>
             <div className="grid grid-cols-1 gap-3">
               {networkLinks.map((site, index) => (
@@ -170,15 +170,15 @@ export function Footer() {
                   href={site.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center justify-between p-3.5 rounded-xl bg-white border border-slate-100 hover:border-emerald-200 hover:bg-emerald-50/30 transition-all group shadow-sm hover:shadow-md"
+                  className="flex items-center justify-between p-3.5 rounded-xl bg-white border border-slate-100 hover:border-amber-200 hover:bg-amber-50/30 transition-all group shadow-sm hover:shadow-md"
                 >
                   <div className="flex items-center gap-3">
-                    <Globe className="w-4 h-4 text-slate-300 group-hover:text-emerald-600" />
+                    <Globe className="w-4 h-4 text-slate-300 group-hover:text-amber-600" />
                     <span className="text-xs font-bold text-slate-600 group-hover:text-slate-900 transition-colors">
                       {site.name}
                     </span>
                   </div>
-                  <ExternalLink className="w-3 h-3 text-slate-300 group-hover:text-emerald-600" />
+                  <ExternalLink className="w-3 h-3 text-slate-300 group-hover:text-amber-600" />
                 </a>
               ))}
             </div>
@@ -193,14 +193,14 @@ export function Footer() {
               © {new Date().getFullYear()} <span className="text-slate-900">Telangana Chess Academy</span>. Empowering strategic minds.
             </p>
             <div className="flex items-center gap-8">
-              <Link href="/privacy" className="text-[10px] font-black uppercase tracking-widest text-slate-400 hover:text-emerald-600 transition-colors">
+              <Link href="/privacy" className="text-[10px] font-black uppercase tracking-widest text-slate-400 hover:text-amber-600 transition-colors">
                 Privacy
               </Link>
-              <Link href="/terms" className="text-[10px] font-black uppercase tracking-widest text-slate-400 hover:text-emerald-600 transition-colors">
+              <Link href="/terms" className="text-[10px] font-black uppercase tracking-widest text-slate-400 hover:text-amber-600 transition-colors">
                 Terms
               </Link>
               <div className="flex items-center gap-2 px-3 py-1 bg-slate-50 rounded-lg border border-slate-100">
-                <ShieldCheck className="w-3.5 h-3.5 text-emerald-500" />
+                <ShieldCheck className="w-3.5 h-3.5 text-amber-500" />
                 <span className="text-[10px] font-black text-slate-500 uppercase tracking-widest">Secure Portal</span>
               </div>
             </div>

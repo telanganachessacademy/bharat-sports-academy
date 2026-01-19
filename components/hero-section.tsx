@@ -6,11 +6,9 @@ import {
   Users,
   Trophy,
   Sparkles,
-  Award,
   Video,
   Bell,
   ChevronRight,
-  Crown,
   MessageCircle,
 } from "lucide-react";
 import { useState, useEffect } from "react";
@@ -64,7 +62,6 @@ export function HeroSection() {
     "/hero-2.jpg",
     "/hero-3.jpg",
     "/hero-5.jpg",
-  
   ];
 
   useEffect(() => {
@@ -77,31 +74,30 @@ export function HeroSection() {
   return (
     <section
       id="home"
-      className="relative min-h-screen flex items-center overflow-hidden bg-slate-50 md:pt-28 pt-30"
+      className="relative min-h-screen flex items-center overflow-hidden bg-white md:pt-28 pt-32"
     >
-      <div className="absolute inset-0 bg-gradient-to-br from-blue-50 via-purple-50 to-pink-50">
-        <div
-          className="absolute inset-0"
-          style={{
-            backgroundImage: `radial-gradient(circle at 25% 25%, rgba(99, 102, 241, 0.1) 0%, transparent 50%),
-                           radial-gradient(circle at 75% 75%, rgba(236, 72, 153, 0.1) 0%, transparent 50%),
-                           radial-gradient(circle at 50% 50%, rgba(139, 92, 246, 0.05) 0%, transparent 50%)`,
-          }}
-        />
+      {/* --- SUBTLE BACKGROUND DECOR --- */}
+      <div className="absolute inset-0 z-0 pointer-events-none">
+        <div className="absolute inset-0 opacity-[0.03]" 
+             style={{ backgroundImage: 'radial-gradient(#0f172a 1px, transparent 1px)', backgroundSize: '30px 30px' }} />
+        <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-blue-50/50 rounded-full blur-3xl" />
+        <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-purple-50/50 rounded-full blur-3xl" />
       </div>
 
       <div className="container max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 py-12">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           
           <div className="space-y-6">
-            <div className="inline-flex items-center gap-3 bg-white px-3 py-2 rounded-full shadow-lg border-2 border-purple-100 animate-bounce-slow">
+            {/* Badge */}
+            <div className="inline-flex items-center gap-3 bg-slate-50 px-3 py-2 rounded-full shadow-sm border border-slate-200 animate-bounce-slow">
               <div className="w-8 h-8 bg-emerald-600 rounded-full flex items-center justify-center">
                 <MessageCircle className="w-4 h-4 text-white" />
               </div>
-              <span className="font-bold text-emerald-600">+91 98 64 64 64 81</span>
-              <Sparkles className="w-5 h-5 text-yellow-500" />
+              <span className="font-bold text-slate-900">+91 98 64 64 64 81</span>
+              <Sparkles className="w-5 h-5 text-amber-500" />
             </div>
 
+            {/* Buttons: Structure and Color Exactly Same */}
             <div className="flex flex-col sm:flex-row gap-2 relative z-20">
               <Button
                 asChild
@@ -129,26 +125,16 @@ export function HeroSection() {
               </Button>
             </div>
 
-            {/* 6 MEETING LINKS UPDATED WITH NEW COLORS */}
+            {/* Meeting Links Grid */}
             <div className="space-y-3 relative z-30">
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
                 {meetingLinks.map((link, idx) => (
-                  <a 
-                    key={idx} 
-                    href={link.href} 
-                    target="_blank" 
-                    rel="noopener noreferrer"
-                    className="block touch-manipulation" 
-                  >
-                    <div
-                      className={`relative overflow-hidden bg-gradient-to-br ${link.bg} p-4 rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300 active:scale-95 cursor-pointer group`}
-                    >
-                      <div className="absolute inset-0 bg-white/10 group-hover:bg-white/25 transition-colors" />
+                  <a key={idx} href={link.href} target="_blank" rel="noopener noreferrer" className="block touch-manipulation">
+                    <div className={`relative overflow-hidden bg-gradient-to-br ${link.bg} p-4 rounded-xl shadow-md hover:shadow-xl transition-all duration-300 active:scale-95 cursor-pointer group`}>
+                      <div className="absolute inset-0 bg-white/10 group-hover:bg-transparent transition-colors" />
                       <div className="relative flex items-center gap-2 text-white">
                         <link.icon className="w-5 h-5" />
-                        <span className="font-semibold text-sm">
-                          {link.label}
-                        </span>
+                        <span className="font-semibold text-sm">{link.label}</span>
                       </div>
                     </div>
                   </a>
@@ -156,23 +142,24 @@ export function HeroSection() {
               </div>
             </div>
 
+            {/* Typography Section (Formatting Kept Exactly Same) */}
             <div className="space-y-6">
-              <h1 className="text-3xl sm:text-2xl lg:text-3xl font-black leading-tight">
-                <span className="text-gray-900">Become a {" "}</span>
-        
-                <span className="bg-emerald-600 bg-clip-text text-transparent animate-gradient">
-                  Chess Master
+              <h1 className="text-xl sm:text-3xl lg:text-4xl font-black leading-tight tracking-tight">
+                <span className="text-slate-900">Become a {" "}</span>
+                <span className="bg-gradient-to-r from-emerald-600 to-teal-500 bg-clip-text text-transparent animate-gradient">
+                  Sports Master
                 </span>
               </h1>
-              <p className="text-xl text-gray-600 leading-relaxed max-w-xl">
-                Telangana chess school empowers you with world-class training
-                from FIDE-rated coaches.
+              <p className="text-xl text-slate-600 leading-relaxed max-w-xl font-medium">
+                Telangana sports academy empowers you with world-class training
+                from certified coaches in an elite environment.
               </p>
             </div>
           </div>
 
-          <div className="relative h-80 sm:h-[400px] lg:h-[500px] rounded-xl overflow-hidden ml-2 shadow-2xl">
-            <div className="relative w-full h-full">
+          {/* Carousel Section */}
+          <div className="relative h-80 sm:h-[400px] lg:h-[550px] rounded-3xl overflow-hidden shadow-2xl border-[12px] border-slate-50">
+            <div className="relative w-full h-full bg-slate-100">
               {carouselImages.map((src, idx) => (
                 <div
                   key={idx}
@@ -182,12 +169,12 @@ export function HeroSection() {
                 >
                   <Image
                     src={src}
-                    alt="Chess"
+                    alt="Telangana Sports Academy"
                     fill
                     className="object-cover"
                     priority={idx === 0}
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-slate-900/40 via-transparent to-transparent" />
                 </div>
               ))}
             </div>
@@ -213,8 +200,8 @@ export function HeroSection() {
           animation: bounce-s22 3s ease-in-out infinite;
         }
         @keyframes pulse-glow {
-          0%, 100% { box-shadow: 0 20px 50px -10px rgba(139, 92, 246, 0.3); }
-          50% { box-shadow: 0 25px 60px -10px rgba(139, 92, 246, 0.5); }
+          0%, 100% { box-shadow: 0 10px 30px -5px rgba(37, 99, 235, 0.3); }
+          50% { box-shadow: 0 15px 40px -5px rgba(37, 99, 235, 0.5); }
         }
         .animate-pulse-glow {
           animation: pulse-glow 2s ease-in-out infinite;

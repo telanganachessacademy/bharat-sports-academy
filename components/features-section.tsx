@@ -92,7 +92,7 @@ export function FeaturesSection() {
           </h2>
           
           <p className="text-lg text-slate-500 font-medium leading-relaxed">
-            At Telangana Chess Academy, we blend time-honored strategies with 
+            At Telangana Sports Academy, we blend time-honored strategies with 
             cutting-edge digital tools to build the grandmasters of tomorrow.
           </p>
         </div>
