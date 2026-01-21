@@ -8,8 +8,6 @@ import Image from "next/image";
 interface NavItem {
   name: string;
   href: string;
-  hasDropdown?: boolean;
-  dropdownItems?: { name: string; href: string }[];
   isExternal?: boolean;
 }
 
@@ -44,56 +42,52 @@ export function Header() {
 
   return (
     <header 
-      className={`fixed w-full z-50 top-0 left-0 transition-all duration-500 ${
+      className={`fixed w-full z-50 top-0 left-0 transition-all duration-300 ${
         isScrolled 
-          ? "bg-slate-900/95 backdrop-blur-md shadow-2xl py-3 border-b border-amber-500/30" 
-          : "bg-transparent py-6"
+          ? "bg-white/95 backdrop-blur-md shadow-md py-3 border-b border-slate-100" 
+          : "bg-transparent py-4 md:py-6"
       }`}
     >
-      {/* --- ELITE TOP BAR --- */}
-      <div className={`overflow-hidden transition-all duration-500 ${isScrolled ? "h-0 opacity-0" : "h-auto opacity-100 mb-4"}`}>
-        <div className="container mx-auto max-w-7xl px-6 flex justify-between items-center text-[11px] font-bold tracking-[0.15em] text-slate-400">
+      {/* --- TOP BAR (Visible only when not scrolled) --- */}
+      <div className={`hidden md:block overflow-hidden transition-all duration-300 ${isScrolled ? "h-0 opacity-0" : "h-auto opacity-100 mb-4"}`}>
+        <div className="container mx-auto max-w-7xl px-6 flex justify-between items-center text-[11px] font-bold tracking-[0.15em] text-slate-500">
           <div className="flex items-center gap-6">
             <a href="tel:+919864646481" className="flex items-center hover:text-amber-500 transition-colors">
               <Phone className="w-3.5 h-3.5 text-amber-500 mr-2" />
               +91 9864646481
             </a>
-            <a href="mailto:telanganachessacademy@gmail.com" className="hidden md:flex items-center hover:text-amber-500 transition-colors">
+            <a href="mailto:telanganasportsacademy@gmail.com" className="flex items-center hover:text-amber-500 transition-colors">
               <Mail className="w-3.5 h-3.5 text-amber-500 mr-2" />
-              ADMIN@TSA.EDU
+              telanganasportsacademy@gmail.com
             </a>
           </div>
-          <div className="flex items-center gap-2 text-amber-500 bg-amber-500/10 px-4 py-1.5 rounded-full border border-amber-500/20">
-             <ShieldCheck className="w-3.5 h-3.5 fill-amber-500/20" />
+          <div className="flex items-center gap-2 text-amber-600 bg-amber-50 px-4 py-1.5 rounded-full border border-amber-100">
+             <ShieldCheck className="w-3.5 h-3.5" />
              <span className="uppercase tracking-widest text-[9px]">Governing Body Certified</span>
           </div>
         </div>
       </div>
 
       {/* --- MAIN NAVIGATION --- */}
-      <div className="container mx-auto max-w-7xl px-6 flex items-center justify-between">
+      <div className="container mx-auto max-w-7xl px-4 md:px-6 flex items-center justify-between">
         
-        {/* Logo Section */}
-        <Link href="/" className="flex items-center gap-4 group shrink-0">
-          <div className="relative w-12 h-12 rounded-lg overflow-hidden bg-white shadow-xl border-2 border-amber-500/50 p-0.5 group-hover:rotate-3 transition-transform">
-            <Image
-              src="/logo.jpeg"
-              alt="Logo"
-              width={48}
-              height={48}
-              className="object-cover w-full h-full"
-            />
-          </div>
-          <div className="flex flex-col">
-            <span className={`text-xl md:text-2xl font-black tracking-tighter transition-colors ${isScrolled ? "text-white" : "text-slate-900"}`}>
-              TELANGANA <span className="text-amber-500 italic">SPORTS</span>
-            </span>
-            <span className="text-[10px] font-bold tracking-[0.3em] uppercase text-amber-500/80">Academy</span>
-          </div>
+        {/* Logo Section - No container/border, Direct normal logo */}
+        <Link href="/" className="flex items-center gap-2 md:gap-3 group shrink-0">
+          <Image
+            src="/telangana-sp.jpeg"
+            alt="Logo"
+            width={48}
+            height={48}
+            className="object-contain w-9 h-9 md:w-12 md:h-12 transition-transform group-hover:scale-105"
+          />
+          {/* Brand Name in One Line */}
+          <h1 className="text-base sm:text-lg md:text-xl font-black tracking-tighter text-slate-900 whitespace-nowrap">
+            TELANGANA <span className="text-amber-500 italic">SPORTS</span> ACADEMY
+          </h1>
         </Link>
 
         {/* Desktop Navigation */}
-        <nav className="hidden lg:flex items-center gap-2">
+        <nav className="hidden lg:flex items-center gap-1">
           {navItems.map((item) => (
             <div key={item.name} className="relative group">
               {item.isExternal ? (
@@ -101,8 +95,7 @@ export function Header() {
                   href={item.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className={`px-4 py-2 text-[12px] font-black uppercase tracking-wider flex items-center gap-1.5 transition-all
-                    ${isScrolled ? "text-slate-300 hover:text-amber-400" : "text-slate-600 hover:text-amber-600"}`}
+                  className="px-3 py-2 text-[11px] xl:text-[12px] font-black uppercase tracking-wider flex items-center gap-1.5 transition-all text-slate-700 hover:text-amber-600"
                 >
                   {item.name}
                   <ExternalLink className="w-3 h-3 opacity-40" />
@@ -110,14 +103,12 @@ export function Header() {
               ) : (
                 <Link
                   href={item.href}
-                  className={`px-4 py-2 text-[12px] font-black uppercase tracking-wider transition-all
-                    ${isScrolled ? "text-slate-300 hover:text-amber-400" : "text-slate-600 hover:text-amber-600"}`}
+                  className="px-3 py-2 text-[11px] xl:text-[12px] font-black uppercase tracking-wider transition-all text-slate-700 hover:text-amber-600"
                 >
                   {item.name}
                 </Link>
               )}
-              {/* Gold Underline Indicator */}
-              <span className="absolute bottom-0 left-4 w-0 h-0.5 bg-amber-500 transition-all group-hover:w-2/3" />
+              <span className="absolute bottom-0 left-3 w-0 h-0.5 bg-amber-500 transition-all group-hover:w-2/3" />
             </div>
           ))}
         </nav>
@@ -125,45 +116,51 @@ export function Header() {
         {/* Mobile Toggle */}
         <button 
           onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-          className={`lg:hidden p-3 rounded-xl transition-all shadow-lg
-            ${isScrolled 
-              ? "bg-amber-500 text-slate-900" 
-              : "bg-slate-900 text-white hover:bg-amber-500"}`}
+          className="lg:hidden p-2.5 rounded-xl transition-all bg-slate-900 text-white hover:bg-amber-500 active:scale-90"
         >
-          {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+          {isMobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
         </button>
       </div>
 
       {/* --- MOBILE OVERLAY --- */}
       <div
-        className={`fixed inset-0 bg-slate-900 transition-all duration-700 lg:hidden pt-32 px-8
+        className={`fixed inset-0 bg-white transition-all duration-500 lg:hidden flex flex-col pt-24 px-6
           ${isMobileMenuOpen 
-            ? "translate-x-0 opacity-100 z-40 pointer-events-auto" 
+            ? "translate-x-0 opacity-100 z-40" 
             : "translate-x-full opacity-0 z-[-1] pointer-events-none"}
         `}
       >
-        <div className="space-y-4">
-          <div className="text-amber-500/50 text-[10px] font-black tracking-[0.5em] uppercase mb-8">Navigation Menu</div>
-          {navItems.map((item, idx) => (
+        <div className="flex-1 overflow-y-auto space-y-2 pb-10">
+          <div className="text-amber-500 text-[10px] font-black tracking-[0.4em] uppercase mb-6 border-b border-slate-100 pb-2">Menu</div>
+          {navItems.map((item) => (
             <Link
               key={item.name}
               href={item.href}
               onClick={() => setIsMobileMenuOpen(false)}
-              className="flex items-center justify-between py-4 border-b border-slate-800 text-lg font-black text-white group"
+              className="flex items-center justify-between py-4 border-b border-slate-50 text-lg font-black text-slate-900 group active:bg-slate-50 rounded-lg px-2 transition-colors"
             >
-              <span className="group-hover:text-amber-500 transition-colors uppercase tracking-tight">
+              <span className="group-active:text-amber-600 uppercase tracking-tight">
                 {item.name}
               </span>
-              <div className="w-8 h-8 rounded-full bg-slate-800 flex items-center justify-center group-hover:bg-amber-500 transition-all">
-                <ChevronRight className="w-4 h-4 text-white" />
-              </div>
+              <ChevronRight className="w-5 h-5 text-slate-300" />
             </Link>
           ))}
           
-          <div className="pt-10 flex flex-col gap-4">
-             <div className="flex items-center gap-3 p-4 rounded-2xl bg-amber-500/10 border border-amber-500/20 text-amber-500">
+          <div className="pt-8 space-y-6">
+             <div className="flex items-center justify-center gap-3 p-4 rounded-2xl bg-amber-500 text-slate-900 font-black shadow-lg shadow-amber-200 uppercase tracking-widest text-sm">
                 <Trophy className="w-5 h-5" />
-                <span className="text-xs font-black uppercase tracking-widest">Enroll for 2024 Season</span>
+                Enroll Now
+             </div>
+             
+             <div className="flex flex-col gap-4 px-2">
+                <a href="tel:+919864646481" className="flex items-center text-slate-500 font-bold text-sm">
+                  <Phone className="w-4 h-4 text-amber-500 mr-3" />
+                  +91 9864646481
+                </a>
+                <a href="mailto:telanganasportsacademy@gmail.com" className="flex items-center text-slate-500 font-bold text-sm">
+                  <Mail className="w-4 h-4 text-amber-500 mr-3" />
+                  telanganasportsacademy@gmail.com
+                </a>
              </div>
           </div>
         </div>

@@ -135,13 +135,13 @@ export function Footer() {
                 </div>
               </a>
 
-              <a href="mailto:telanganachessacademy@gmail.com" className="flex items-center gap-4 group p-4 rounded-2xl bg-slate-50 border border-transparent hover:border-blue-100 hover:bg-blue-50/30 transition-all">
+              <a href="mailto:telanganasportsacademy@gmail.com" className="flex items-center gap-4 group p-4 rounded-2xl bg-slate-50 border border-transparent hover:border-blue-100 hover:bg-blue-50/30 transition-all">
                 <div className="w-10 h-10 bg-white shadow-sm border border-slate-100 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform">
                   <Mail className="w-4 h-4 text-blue-600" />
                 </div>
                 <div className="flex flex-col min-w-0">
                   <span className="text-[10px] text-slate-400 font-black uppercase tracking-widest">Email</span>
-                  <span className="text-sm font-bold text-slate-700 truncate">telanganachessacademy@gmail.com</span>
+                  <span className="text-sm font-bold text-slate-700 truncate">telanganasportsacademy@gmail.com</span>
                 </div>
               </a>
 

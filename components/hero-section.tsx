@@ -90,7 +90,7 @@ export function HeroSection() {
           <div className="space-y-6">
             {/* Badge */}
             <div className="inline-flex items-center gap-3 bg-slate-50 px-3 py-2 rounded-full shadow-sm border border-slate-200 animate-bounce-slow">
-              <div className="w-8 h-8 bg-emerald-600 rounded-full flex items-center justify-center">
+              <div className="w-8 h-8 bg-amber-500 rounded-full flex items-center justify-center">
                 <MessageCircle className="w-4 h-4 text-white" />
               </div>
               <span className="font-bold text-slate-900">+91 98 64 64 64 81</span>
@@ -146,7 +146,7 @@ export function HeroSection() {
             <div className="space-y-6">
               <h1 className="text-xl sm:text-3xl lg:text-4xl font-black leading-tight tracking-tight">
                 <span className="text-slate-900">Become a {" "}</span>
-                <span className="bg-gradient-to-r from-emerald-600 to-teal-500 bg-clip-text text-transparent animate-gradient">
+                <span className="bg-amber-500 bg-clip-text text-transparent animate-gradient">
                   Sports Master
                 </span>
               </h1>
