@@ -84,7 +84,7 @@ export function DemoBookingCTA() {
                 <span>Join India's Top Academy</span>
               </div>
               
-              <h2 className="text-3xl md:text-5xl font-black text-blue-950 leading-tight tracking-tight uppercase">
+              <h2 className="text-2xl md:text-4xl font-black text-blue-950 leading-tight tracking-tight uppercase">
                 Experience the <br/>
                 <span className="text-orange-600 italic">Bharat Way</span>
               </h2>

@@ -81,7 +81,7 @@ export default function CoachesPage() {
             <span>National Training Faculty</span>
           </div>
           
-          <h1 className="text-4xl md:text-6xl font-black mb-6 text-blue-950 tracking-tighter leading-none uppercase">
+          <h1 className="text-2xl md:text-4xl font-black mb-6 text-blue-950 tracking-tighter leading-none uppercase">
             Our Expert <span className="text-orange-600 italic">Mentors.</span>
           </h1>
           
@@ -127,7 +127,7 @@ export default function CoachesPage() {
                       <div className={`inline-block px-3 py-1 rounded-lg text-[9px] md:text-[10px] font-black uppercase tracking-widest mb-3 md:mb-4 border ${styles.badge}`}>
                         {coach.title}
                       </div>
-                      <h3 className="text-3xl md:text-5xl font-black text-blue-950 mb-2 md:mb-4 tracking-tight group-hover:text-orange-600 transition-colors uppercase italic">
+                      <h3 className="text-xl md:text-3xl font-black text-blue-950 mb-2 md:mb-4 tracking-tight group-hover:text-orange-600 transition-colors uppercase italic">
                         {coach.name}
                       </h3>
                       <p className="text-slate-500 font-medium text-sm md:text-lg leading-relaxed">

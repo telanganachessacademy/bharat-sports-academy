@@ -55,8 +55,8 @@ export function TestimonialsSection() {
             <span>Success Stories</span>
           </div>
           
-          <h2 className="text-3xl md:text-5xl font-black text-blue-950 tracking-tight leading-none">
-            Voices of Our <br />
+          <h2 className="text-2xl md:text-4xl font-black text-blue-950 tracking-tight leading-none">
+            Voices of Our {" "}
             <span className="text-orange-600 italic">National Champions</span>
           </h2>
           
@@ -117,22 +117,22 @@ export function TestimonialsSection() {
             <div className="space-y-2 md:space-y-4">
               <div className="flex items-center justify-center lg:justify-start gap-2">
                 <Trophy className="w-6 h-6 text-orange-500" />
-                <h3 className="text-2xl md:text-4xl font-black text-white tracking-tight uppercase">Ready to join the elite?</h3>
+                <h3 className="text-xl md:text-3xl font-black text-white tracking-tight uppercase">Ready to join the elite?</h3>
               </div>
               <p className="text-blue-200/70 font-medium text-sm md:text-lg max-w-md">The path to professional excellence starts here at Bharat Sports Academy.</p>
             </div>
             
             <div className="flex flex-wrap justify-center gap-8 md:gap-20">
               <div className="flex flex-col items-center lg:items-start group">
-                <span className="text-2xl md:text-5xl font-black text-white mb-1 group-hover:text-orange-500 transition-colors tracking-tighter">5,000+</span>
+                <span className="text-xl md:text-3xl font-black text-white mb-1 group-hover:text-orange-500 transition-colors tracking-tighter">5,000+</span>
                 <span className="text-[8px] md:text-[10px] text-blue-300/50 font-black uppercase tracking-[0.2em]">National Athletes</span>
               </div>
               <div className="flex flex-col items-center lg:items-start group">
-                <span className="text-2xl md:text-5xl font-black text-white mb-1 group-hover:text-orange-500 transition-colors tracking-tighter">100+</span>
+                <span className="text-xl md:text-3xl font-black text-white mb-1 group-hover:text-orange-500 transition-colors tracking-tighter">100+</span>
                 <span className="text-[8px] md:text-[10px] text-blue-300/50 font-black uppercase tracking-[0.2em]">Regional Hubs</span>
               </div>
               <div className="flex flex-col items-center lg:items-start group">
-                <span className="text-2xl md:text-5xl font-black text-white mb-1 group-hover:text-orange-500 transition-colors tracking-tighter">150+</span>
+                <span className="text-xl md:text-3xl font-black text-white mb-1 group-hover:text-orange-500 transition-colors tracking-tighter">150+</span>
                 <span className="text-[8px] md:text-[10px] text-blue-300/50 font-black uppercase tracking-[0.2em]">Elite Coaches</span>
               </div>
             </div>

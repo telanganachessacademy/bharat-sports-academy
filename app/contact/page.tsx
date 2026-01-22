@@ -81,7 +81,7 @@ export default function ContactPage() {
             <Flag className="w-3.5 h-3.5 text-orange-600" />
             <span>National Admissions Center</span>
           </div>
-          <h1 className="text-4xl md:text-6xl font-black mb-6 text-blue-950 tracking-tighter leading-none uppercase">
+          <h1 className="text-2xl md:text-4xl font-black mb-6 text-blue-950 tracking-tighter leading-none uppercase">
             Start Your <span className="text-orange-600 italic">Journey.</span>
           </h1>
           <p className="text-sm md:text-lg text-slate-500 font-medium max-w-2xl mx-auto leading-relaxed">
@@ -267,7 +267,7 @@ export default function ContactPage() {
              <div className="flex justify-center mb-6">
                 <ShieldCheck className="w-12 h-12 text-blue-950" />
              </div>
-             <h2 className="text-3xl md:text-5xl font-black text-blue-950 tracking-tight uppercase italic">Elite Support</h2>
+             <h2 className="text-2xl md:text-4xl font-black text-blue-950 tracking-tight uppercase italic">Elite Support</h2>
              <p className="text-sm md:text-lg text-slate-500 font-medium">Quick answers for dedicated athletes.</p>
           </div>
           

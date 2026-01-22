@@ -92,7 +92,7 @@ Consistency is the bridge between goals and accomplishment. At Bharat Sports Aca
             <span>Athletic Intelligence Hub</span>
           </div>
           
-          <h1 className="text-4xl md:text-6xl font-black mb-6 text-blue-950 tracking-tighter leading-none uppercase">
+          <h1 className="text-2xl md:text-4xl font-black mb-6 text-blue-950 tracking-tighter leading-none uppercase">
             Elite <span className="text-orange-600 italic">Insights.</span>
           </h1>
           

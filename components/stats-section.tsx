@@ -146,7 +146,7 @@ export function StatsSection() {
             <span>Academy Metrics</span>
           </div>
           
-          <h2 className="text-3xl md:text-5xl font-black text-blue-950 mb-4 md:mb-6 tracking-tight leading-tight uppercase">
+          <h2 className="text-2xl md:text-4xl font-black text-blue-950 mb-4 md:mb-6 tracking-tight leading-tight uppercase">
             Excellence in <span className="text-orange-600 italic">Numbers</span>
           </h2>
           
