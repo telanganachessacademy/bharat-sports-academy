@@ -22,39 +22,39 @@ export function HeroSection() {
   // DATA KEPT EXACTLY THE SAME AS ORIGINAL
   const meetingLinks = [
     {
-      href: "https://meet.google.com/vjj-cfpx-dav?pli=1",
+      href: "https://meet.google.com/nhx-mfzc-fsi",
       icon: Video,
       label: "G-MEET",
       bg: "from-blue-900 to-blue-950",
     },
     {
-      href: "https://meet.google.com/isn-hyzm-bdk",
+      href: "https://meet.jit.si/TelanganaChessAcademy",
       icon: Play,
-      label: "TCA Meeting",
+      label: "START CALL",
       bg: "from-orange-500 to-orange-600",
     },
     {
-      href: "https://meet.google.com/wuk-nfie-mgx",
+      href: "https://meet.google.com/isn-hyzm-bdk",
       icon: Play,
-      label: "NARESH NAIK",
+      label: "TCA MEETING",
       bg: "from-slate-700 to-slate-900",
     },
     {
-      href: "https://meet.google.com/atu-ziid-ojg",
+      href: "https://meet.google.com/mwk-zhcq-fts",
       icon: Sparkles,
-      label: "TCS Meeting",
+      label: "BCA MEETING",
       bg: "from-blue-800 to-indigo-900",
     },
     {
-      href: "https://meet.google.com/uux-vyxa-pgq",
+      href: "https://meet.google.com/azx-brjh-ccv",
       icon: Bell,
-      label: "BCA Meeting",
+      label: "HCI MEETING",
       bg: "from-orange-600 to-red-700",
     },
     {
-      href: "https://meet.jit.si/TelanganaChessAcademy",
+      href: "https://meet.google.com/aoq-xcnz-mwx",
       icon: Bell,
-      label: "START CALL",
+      label: "NARESH NAIK",
       bg: "from-indigo-900 to-blue-950",
     },
   ];
