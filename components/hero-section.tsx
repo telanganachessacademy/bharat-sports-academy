@@ -22,9 +22,9 @@ export function HeroSection() {
   // DATA KEPT EXACTLY THE SAME AS ORIGINAL
   const meetingLinks = [
     {
-      href: "https://meet.google.com/nhx-mfzc-fsi",
+      href: "https://meet.google.com/isn-hyzm-bdk",
       icon: Video,
-      label: "G-MEET",
+      label: "TCA MEETING",
       bg: "from-blue-900 to-blue-950",
     },
     {
@@ -34,9 +34,9 @@ export function HeroSection() {
       bg: "from-orange-500 to-orange-600",
     },
     {
-      href: "https://meet.google.com/isn-hyzm-bdk",
+      href: "https://meet.google.com/nhx-mfzc-fsi",
       icon: Play,
-      label: "TCA MEETING",
+      label: "G-MEET",
       bg: "from-slate-700 to-slate-900",
     },
     {
